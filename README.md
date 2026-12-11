@@ -23,3 +23,17 @@ Use fictional notices for the demo. Literal matching catches unsupported text bu
 
 ## Submission and credits
 Create your repository during the event, commit your working stages, record the actual run, and keep the local demo ready. Include the problem, design, safety controls and observed results in your write-up. Credits: Python standard library (including sqlite3), SQLite, Ollama and Qwen2.5 by the Qwen team. Disclose AI coding assistance as required by the event.
+
+## Live test results
+
+I ran the organizer on three fictional placement notices using a local Qwen2.5 model. It added two valid notices to the CSV tracker. For Maple Circuit Labs, it selected the January 22 application deadline from a notice that also mentioned a February 3 interview. It routed the third notice to review because the deadline was missing.
+
+I submitted the first notice again. The organizer logged “Already recorded,” and the tracker stayed at two rows.
+## Live test results
+
+I tested three fictional placement notices using a local Qwen2.5 model.
+
+- Blue Finch Analytics was added to the tracker with the correct deadline of 2027-01-15.
+- For Maple Circuit Labs, the organizer selected the application deadline of 2027-01-22 from a notice that also mentioned an interview on 2027-02-03.
+- The third notice went to review because its application deadline was missing.
+- When I submitted the first notice again, the organizer logged "Already recorded" and the tracker stayed at two rows.
